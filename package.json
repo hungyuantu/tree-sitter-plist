@@ -1,0 +1,6 @@
+{
+  "name": "tree-sitter-plist",
+  "type": "module",
+  "devDependencies": { "@biomejs/biome": "^2.6.11", "tree-sitter-cli": "^0.27.3" },
+  "packageManager": "pnpm@12.29.0"
+}
